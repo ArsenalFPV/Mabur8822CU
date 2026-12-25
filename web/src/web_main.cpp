@@ -851,7 +851,7 @@ int live_loop(const LiveOpts& o, const maburgs::Config& cfg, uint8_t ch, int wid
 // (Jaguar1, 1T1R). The page's WebUSB chooser filters by vendor only
 // (logic.mjs USB_FILTERS).
 const std::vector<maburgs::RadioFrontend::UsbId> kCards = {
-    {0x0bda, 0xa81a}, {0x0bda, 0x881a}, {0x0bda, 0x8812}, {0x0bda, 0xc812},
+    {0x0bda, 0xa81a}, {0x0bda, 0x881a}, {0x0bda, 0x8812}, {0x0bda, 0xc812}, {0x0bda, 0xc82c},
     {0x2357, 0x011e}, {0x2357, 0x0120}, {0x2357, 0x0122},
 };
 
